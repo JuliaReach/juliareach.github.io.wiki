@@ -44,4 +44,5 @@ Press Ctrl+C to stop
 - [Official documentation](https://wowchemy.com/docs/)
 - [Demo page](https://academic-demo.netlify.app/)
 - [Hugo template repo](https://github.com/wowchemy/starter-academic)
-- [Customizing fonts](https://wowchemy.com/docs/customization/#custom-theme). [Google Fonts](https://fonts.google.com/).
+- [Customizing fonts](https://wowchemy.com/docs/customization/#custom-theme).
+    - Free web [Google Fonts](https://fonts.google.com/).
