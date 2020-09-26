@@ -38,3 +38,9 @@ Running in Fast Render Mode. For full rebuilds on change: hugo server --disableF
 Web Server is available at //localhost:1313/ (bind address 127.0.0.1)
 Press Ctrl+C to stop
 ```
+
+## Hugo Academic resources
+
+- [Official documentation](https://wowchemy.com/docs/)
+- [Demo page](https://academic-demo.netlify.app/)
+- [Hugo template repo](https://github.com/wowchemy/starter-academic)
