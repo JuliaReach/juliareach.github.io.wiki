@@ -6,3 +6,35 @@
 ## Troubleshooting
 
 - https://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages
+
+## Installing
+
+- Download the binary file for the `hugo_extended` latest release from https://github.com/gohugoio/hugo/releases
+- Clone the repo https://github.com/wowchemy/starter-academic
+- Copy the binary `hugo_extended` to the folder `starter-academic`.
+-  Run the command `$ ./hugo server`. The output should be similar to:
+
+```julia
+$ ./hugo server
+Start building sites … 
+
+                   | EN  
+-------------------+-----
+  Pages            | 37  
+  Paginator pages  |  0  
+  Non-page files   |  1  
+  Static files     |  3  
+  Processed images | 26  
+  Aliases          |  5  
+  Sitemaps         |  1  
+  Cleaned          |  0  
+
+Built in 243 ms
+Watching for changes in /home/mforets/Projects/HugoAcademic/starter-academic/{assets,content,data,static}
+Watching for config changes in /home/mforets/Projects/HugoAcademic/starter-academic/config.toml, /home/mforets/Projects/HugoAcademic/starter-academic/config/_default, /home/mforets/Projects/HugoAcademic/starter-academic/go.mod
+Environment: "development"
+Serving pages from memory
+Running in Fast Render Mode. For full rebuilds on change: hugo server --disableFastRender
+Web Server is available at //localhost:1313/ (bind address 127.0.0.1)
+Press Ctrl+C to stop
+```
