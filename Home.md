@@ -46,3 +46,7 @@ Press Ctrl+C to stop
 - [Hugo template repo](https://github.com/wowchemy/starter-academic)
 - [Customizing fonts](https://wowchemy.com/docs/customization/#custom-theme).
     - Free web [Google Fonts](https://fonts.google.com/).
+
+## Julia-related 
+
+- https://discourse.julialang.org/t/adding-your-blog-to-juliabloggers/50128/8
