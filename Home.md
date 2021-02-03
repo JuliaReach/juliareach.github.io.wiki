@@ -47,6 +47,10 @@ Press Ctrl+C to stop
 - [Customizing fonts](https://wowchemy.com/docs/customization/#custom-theme).
     - Free web [Google Fonts](https://fonts.google.com/).
 
-## Julia-related 
+## Blogging 
 
 - https://discourse.julialang.org/t/adding-your-blog-to-juliabloggers/50128/8
+
+## Web apps
+
+- https://github.com/plotly/Dash.jl
