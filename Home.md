@@ -46,6 +46,7 @@ Press Ctrl+C to stop
 - [Hugo template repo](https://github.com/wowchemy/starter-academic)
 - [Customizing fonts](https://wowchemy.com/docs/customization/#custom-theme).
     - Free web [Google Fonts](https://fonts.google.com/).
+- https://varmara.github.io/post/2019-01-15-deploying-a-hugo-based-website-on-github-user-pages/
 
 ## Blogging 
 
@@ -54,3 +55,4 @@ Press Ctrl+C to stop
 ## Web apps
 
 - https://github.com/plotly/Dash.jl
+
